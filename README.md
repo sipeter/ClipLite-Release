@@ -1,21 +1,24 @@
+<p align="right">
+  <strong>English</strong> | <a href="./README.zh-CN.md">简体中文</a>
+</p>
+
 # ClipLite
 
-轻量、顺手的 Windows 剪贴板历史、快捷短语、全局截图贴图与本地隐私打码工具（单文件绿色便携、免安装、免运行库）。
+A lightweight, clean Windows utility for clipboard history, quick phrases, instant screenshot & desktop pinning, and local privacy redaction — single-file portable, no installation or runtime required.
 
-## 下载方式（Windows 10 / 11 x64）
+## Download (Windows 10 / 11 x64)
 
-- **高速直连（CF R2）**：[ClipLite-0.4.0-win-x64-portable.zip](https://dl.ziansoft.com/cliplite/ClipLite-0.4.0-win-x64-portable.zip)（约 2.6 MB）
-- **GitHub Releases**：[查看 v0.4.0 发布页](https://github.com/sipeter/ClipLite-Release/releases/tag/v0.4.0)
+- **GitHub Releases**: [Download ClipLite v0.4.0](https://github.com/sipeter/ClipLite-Release/releases/tag/v0.4.0) (`ClipLite-0.4.0-win-x64-portable.zip`, ~2.6 MB)
 
-> **首次使用**：下载解压 `ClipLite-0.4.0-win-x64-portable.zip`，直接运行 `ClipLite.exe` 即可。  
-> **老版本升级（v0.3.0 及以上）**：托盘右键「检查更新…」即可自动升级并无损迁移数据；如需更清爽的目录，也可直接下载新版覆盖并保留原 `data/` 目录。
+> **First-time use**: Extract `ClipLite-0.4.0-win-x64-portable.zip` and run `ClipLite.exe` directly (portable, all data is stored in the local `data/` folder).  
+> **Upgrading from v0.3.0+**: Right-click the system tray icon and choose **Check for Updates...** to upgrade automatically with lossless data migration. For a cleaner folder, you can also extract the new portable package while keeping your existing `data/` folder.
 
-## 最新版本：v0.4.0（2026-12-27）
+## Latest Release: v0.4.0 (2026-12-27)
 
-- **极简单文件版**：免安装免运行库，压缩包缩至约 2.6 MB，待机更省内存，界面焕新圆角风格。
-- **保险箱独立存放**：保险箱可单独指定目录与剪贴板历史分开存放，支持加密备份及导出手机端 KeePassDX 副本。
-- **历史不限与搜索增强**：文本和图片历史支持不限条数保存与一键整理；保险箱支持按需防窥搜索密码。
-- **截图与贴图进阶**：F1 支持子区域与纯色抠图及取色复制；贴图与预览新增旋转、镜像、边角拖拽缩放与柔和阴影。
-- **打码与体验修复**：打码新增模糊与自由画笔，箭头升级锥形样式；修复长文本预览空白与截图输入法干扰。
+- **Ultra-light single-file edition**: No installation or runtime required; package size reduced to ~2.6 MB with ultra-low idle memory usage and a refreshed rounded UI.
+- **Separate vault storage**: Store your encrypted vault in a separate folder from clipboard history, with encrypted backups and one-way export to KeePassDX for mobile.
+- **Unlimited history & smarter search**: Save unlimited text and image history with one-click cleanup, plus opt-in privacy-masked password search in the vault.
+- **Upgraded screenshots & pinning**: `F1` adds sub-region / solid-backdrop image detection and color picking; pinned images and previews gain rotation, flipping, corner drag resizing, and soft shadows.
+- **Redaction & polish**: Added blur and freehand brush redaction along with tapered arrows; fixed blank gaps in long-text previews and IME interference during screenshots.
 
-完整更新历史请查看 [CHANGELOG.md](./CHANGELOG.md)。
+See [CHANGELOG.md](./CHANGELOG.md) for the full release history.
